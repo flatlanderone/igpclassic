@@ -136,3 +136,5 @@ Chonky - helping with progression.xml
 and many other community members.
 
 For Sketchfab free assets, see model_credits.md file in **IGP_Resources**.
+
+Weapon sounds by Navaro and Magmacow used under the Creative Commons Attribution-NonCommercial 4.0 International License.
