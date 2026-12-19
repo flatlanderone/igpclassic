@@ -8,6 +8,8 @@ From release 3.3.0.6.0.0 this project adheres to [Semantic Versioning](https://s
 
 ## [Unreleased]
 
+## [3.5.0.6.0.2] - 2026-12-xx
+
 ## [3.4.0.6.0.1] - 2026-11-03
 
 ### Changed
