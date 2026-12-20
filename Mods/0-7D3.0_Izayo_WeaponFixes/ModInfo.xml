@@ -4,8 +4,8 @@
 	<DisplayName value="Izayo Weapon Fixes for IZY Classic" />
 	<Description value="Izayo Weapon Fixes for IZY Classic." />
 	<Author value="FuriousRamsay" />
-	<Version value="3.5.0.110" />
-	<InternalVersion value="3.5.0.1.1.1" />
+	<Version value="3.5.0.112" />
+	<InternalVersion value="3.5.0.1.1.2" />
 	<Website value="https://github.com/flatlanderone/gunpack" />
 	<SkipWithAntiCheat value="true" />
 </xml>

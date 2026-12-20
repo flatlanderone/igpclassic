@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\_7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\IzayoUtils.csproj": {}
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\IzayoUtils.csproj": {}
   },
   "projects": {
-    "D:\\_7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\IzayoUtils.csproj": {
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\IzayoUtils.csproj": {
       "version": "1.7.0",
       "restore": {
-        "projectUniqueName": "D:\\_7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\IzayoUtils.csproj",
+        "projectUniqueName": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\IzayoUtils.csproj",
         "projectName": "IzayoUtils",
-        "projectPath": "D:\\_7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\IzayoUtils.csproj",
+        "projectPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\IzayoUtils.csproj",
         "packagesPath": "C:\\Users\\Etienne\\.nuget\\packages\\",
-        "outputPath": "D:\\_7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\obj\\",
+        "outputPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\7 Days To Die\\Mods\\0-7D3.0_Izayo_WeaponFixes\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Etienne\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -41,7 +41,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net481": {
@@ -55,7 +55,7 @@
               "autoReferenced": true
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101\\RuntimeIdentifierGraph.json"
         }
       }
     }

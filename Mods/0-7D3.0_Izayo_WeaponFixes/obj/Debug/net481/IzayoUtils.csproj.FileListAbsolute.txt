@@ -5,3 +5,10 @@ D:\_7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\obj\Debug\net481\IzayoUtils.dll
 D:\_7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\obj\Debug\net481\IzayoUtils.pdb
 D:\_7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\IzayoUtils.dll
 D:\_7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\IzayoUtils.pdb
+C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\obj\Debug\net481\IzayoUtils.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\obj\Debug\net481\IzayoUtils.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\obj\Debug\net481\IzayoUtils.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\obj\Debug\net481\IzayoUtils.dll
+C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\obj\Debug\net481\IzayoUtils.pdb
+C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\IzayoUtils.dll
+C:\Program Files (x86)\Steam\steamapps\common\7 Days To Die\Mods\0-7D3.0_Izayo_WeaponFixes\IzayoUtils.pdb

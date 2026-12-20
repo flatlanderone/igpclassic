@@ -1,4 +1,4 @@
-# IZY Classic for 7 Days To Die 3.4.0 - v3.4.0.6.0.1 - 3.4.0.601
+# IZY Classic for 7 Days To Die 3.5.0 - v3.5.0.6.0.3 - 3.5.0.603
 
 ## Overview
 
@@ -52,7 +52,7 @@ IZY Classic and the required mods are available on [Smörgåsbord](https://www.n
 
 ## Requirements
 
- - 7 Days to Die v3.4. The mod is not compatible with 7 Days to Die v2.6. Not tested with 7 Days to Die v3.3.
+ - 7 Days to Die v3.5. The mod is not compatible with earlier versions of 7 Days to Die.
  - EAC must be disabled.
  - All the required mods must be installed on the client and on the server.
 
